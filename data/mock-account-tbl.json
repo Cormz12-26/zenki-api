@@ -1,0 +1,30 @@
+{
+    "stduser": {
+        "id": "a7e2baa6-01a3-5b2f-9329-7ae4183c5129",
+        "fullName": "Standard User",
+        "hash": "$2b$12$QVESpN4aa6bkRh/yMuZmY.G8RyXUQgc/DFKj1ZPs1fcMr7v7DCKFe",
+        "userLevel": 0,
+        "createdAt": 1773946391
+    },
+    "moderator": {
+        "id": "45631eaa-f563-5dfa-a8b0-4cae1f5e75a2",
+        "fullName": "Content Moderator",
+        "hash": "$2b$12$Hy4Ucgm9ZfE2CHNSgR76g.TiFOBbVicAB3A8N2pWQ/fLrLL/FT3Yi",
+        "userLevel": 1,
+        "createdAt": 1773946436
+    },
+    "admin": {
+        "id": "ae6c10d0-0b13-554c-b976-a05d8a18f0cc",
+        "fullName": "System Admin",
+        "hash": "$2b$12$BGfIpE78/YvNfVd4sTcNeOR1L1xnduaIU52bH0u/4OWHkKfEspW1K",
+        "userLevel": 2,
+        "createdAt": 1773946461
+    },
+    "superadmin": {
+        "id": "e48cddda-f3b8-5ca2-9fc5-28be55da99b0",
+        "fullName": "Super Admin",
+        "hash": "$2b$12$bfDSE4suJM49Iq/HGaMMaeebdOC.td3ZdvWAwLQvv.P7NMiLIUkB2",
+        "userLevel": 3,
+        "createdAt": 1773946486
+    }
+}
