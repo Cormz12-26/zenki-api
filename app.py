@@ -83,7 +83,7 @@ def authorize_user(uname, pw):
         if bcrypt.hashpw(pw.encode(), hashed):
             user_level = account["userLevel"]
             full_name = account["fullName"]
-            return user_level, 
+            return user_level, full_name
             return -1, ""
         
 def generate_access_token(uname, user_level):
